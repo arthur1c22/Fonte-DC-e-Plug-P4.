@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Interativo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Quiz Interativo</h1>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="fonte.html">Fonte DC</a>
+    <a href="plug.html">Plug P4</a>
+    <a href="conector.html">Conector P4 CPU</a>
+    <a href="aplicacoes.html">Aplicações</a>
+    <a href="quiz.html">Quiz</a>
+  </nav>
+</header>
+<main>
+<section>
+<h2>Pergunta 1</h2>
+<p>Qual desses conectores alimenta uma CPU?</p>
+<button onclick="responder('errado')">Plug P4 DC</button>
+<button onclick="responder('certo')">Conector P4 4 Pinos</button>
+<button onclick="responder('errado')">USB</button>
+<p id="resposta"></p>
+</section>
+<section>
+<h2>Pergunta 2</h2>
+<p>Qual cuidado é essencial ao usar uma fonte DC?</p>
+<button onclick="responder2('certo')">Verificar polaridade e tensão</button>
+<button onclick="responder2('errado')">Usar qualquer fonte</button>
+<p id="resposta2"></p>
+<a href="index.html">← Voltar ao Início</a>
+</section>
+
+<script>
+function responder(resp){
+  document.getElementById('resposta').innerText = resp==='certo' ? '✅ Correto!' : '❌ Incorreto.';
+}
+function responder2(resp){
+  document.getElementById('resposta2').innerText = resp==='certo' ? '✅ Correto!' : '❌ Incorreto.';
+}
+</script>
+</main>
+<footer></footer>
+</body>
+</html>
